@@ -454,8 +454,12 @@ async def download_sow(sow_id: str):
 @api_router.get("/sow-history")
 async def get_sow_history():
     """Get history of generated SOWs."""
-    sows = await db.sows.find().sort("created_at", -1).limit(20).to_list(20)
-    return sows
+    try:
+        sows = await db.sows.find({}, {"_id": 0}).sort("created_at", -1).limit(20).to_list(20)
+        return sows
+    except Exception as e:
+        logger.error(f"Error fetching SOW history: {e}")
+        return []
 
 # Include the router in the main app
 app.include_router(api_router)
