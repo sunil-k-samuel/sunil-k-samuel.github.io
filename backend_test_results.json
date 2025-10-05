@@ -1,0 +1,285 @@
+{
+  "total_tests": 9,
+  "passed_tests": 8,
+  "failed_tests": 1,
+  "success_rate": 88.88888888888889,
+  "test_results": [
+    {
+      "test_name": "Root API Endpoint",
+      "success": true,
+      "details": "Status: 200 (expected 200)",
+      "response_data": {
+        "message": "Resolve Tech Solutions - Managed Services Cost Estimator"
+      },
+      "timestamp": "2025-10-05T23:39:37.540888"
+    },
+    {
+      "test_name": "Unit Costs API",
+      "success": true,
+      "details": "Status: 200 (expected 200)",
+      "response_data": [
+        {
+          "category": "On-Premise",
+          "component": "Server Management",
+          "unit": "per server",
+          "monthly_rate": 180.0
+        },
+        {
+          "category": "On-Premise",
+          "component": "Endpoint Management",
+          "unit": "per endpoint",
+          "monthly_rate": 55.0
+        },
+        {
+          "category": "On-Premise",
+          "component": "User Support",
+          "unit": "per user",
+          "monthly_rate": 25.0
+        },
+        {
+          "category": "On-Premise",
+          "component": "Network Device Management",
+          "unit": "per device",
+          "monthly_rate": 150.0
+        },
+        {
+          "category": "On-Premise",
+          "component": "Security Monitoring",
+          "unit": "per deployment",
+          "monthly_rate": 2500.0
+        },
+        {
+          "category": "On-Premise",
+          "component": "Backup Storage",
+          "unit": "per GB",
+          "monthly_rate": 2.0
+        },
+        {
+          "category": "On-Premise",
+          "component": "On-site Support",
+          "unit": "per hour",
+          "monthly_rate": 70.0
+        },
+        {
+          "category": "On-Premise",
+          "component": "Printer Management",
+          "unit": "per printer",
+          "monthly_rate": 35.0
+        },
+        {
+          "category": "On-Premise",
+          "component": "Database Management",
+          "unit": "per database",
+          "monthly_rate": 300.0
+        },
+        {
+          "category": "On-Premise",
+          "component": "Application Management",
+          "unit": "per application",
+          "monthly_rate": 250.0
+        },
+        {
+          "category": "Cloud",
+          "component": "Cloud Workload Management",
+          "unit": "per workload",
+          "monthly_rate": 60.0
+        },
+        {
+          "category": "Cloud",
+          "component": "Cloud Storage Management",
+          "unit": "per GB",
+          "monthly_rate": 2.0
+        },
+        {
+          "category": "Cloud",
+          "component": "Cloud Database Management",
+          "unit": "per database",
+          "monthly_rate": 180.0
+        },
+        {
+          "category": "Cloud",
+          "component": "Cloud Application Management",
+          "unit": "per application",
+          "monthly_rate": 120.0
+        },
+        {
+          "category": "Cloud",
+          "component": "Cloud Security Services",
+          "unit": "per deployment",
+          "monthly_rate": 1200.0
+        },
+        {
+          "category": "Cloud",
+          "component": "Cloud Backup & DR",
+          "unit": "per service",
+          "monthly_rate": 800.0
+        },
+        {
+          "category": "Cloud",
+          "component": "Cloud Networking",
+          "unit": "per service",
+          "monthly_rate": 500.0
+        },
+        {
+          "category": "Cloud",
+          "component": "Cloud Monitoring",
+          "unit": "per service",
+          "monthly_rate": 400.0
+        },
+        {
+          "category": "Cloud",
+          "component": "Data Transfer",
+          "unit": "per GB",
+          "monthly_rate": 1.0
+        },
+        {
+          "category": "Cloud",
+          "component": "Cloud Support",
+          "unit": "per hour",
+          "monthly_rate": 85.0
+        },
+        {
+          "category": "ERP",
+          "component": "SAP Managed Services",
+          "unit": "per VM/shared",
+          "monthly_rate": 500.0
+        },
+        {
+          "category": "ERP",
+          "component": "Oracle Managed Services",
+          "unit": "per VM/shared",
+          "monthly_rate": 450.0
+        },
+        {
+          "category": "ERP",
+          "component": "Workday Support Services",
+          "unit": "per VM/shared",
+          "monthly_rate": 350.0
+        },
+        {
+          "category": "ERP",
+          "component": "Salesforce Administration",
+          "unit": "per VM/shared",
+          "monthly_rate": 300.0
+        },
+        {
+          "category": "ERP",
+          "component": "Microsoft Dynamics",
+          "unit": "per VM/shared",
+          "monthly_rate": 400.0
+        },
+        {
+          "category": "ERP",
+          "component": "NetSuite Administration",
+          "unit": "per VM/shared",
+          "monthly_rate": 325.0
+        }
+      ],
+      "timestamp": "2025-10-05T23:39:37.574983"
+    },
+    {
+      "test_name": "Unit Costs Data Structure",
+      "success": true,
+      "details": "Found 26 cost items with proper structure",
+      "response_data": null,
+      "timestamp": "2025-10-05T23:39:37.575575"
+    },
+    {
+      "test_name": "ERP Systems API",
+      "success": true,
+      "details": "Status: 200 (expected 200)",
+      "response_data": {
+        "erp_systems": [
+          {
+            "name": "SAP",
+            "type": "Enterprise ERP",
+            "base_cost": 500
+          },
+          {
+            "name": "Oracle ERP Cloud",
+            "type": "Cloud ERP",
+            "base_cost": 450
+          },
+          {
+            "name": "Workday",
+            "type": "HR & Finance",
+            "base_cost": 350
+          },
+          {
+            "name": "Salesforce",
+            "type": "CRM Platform",
+            "base_cost": 300
+          },
+          {
+            "name": "Microsoft Dynamics 365",
+            "type": "Business Applications",
+            "base_cost": 400
+          },
+          {
+            "name": "NetSuite",
+            "type": "Cloud Business Suite",
+            "base_cost": 325
+          },
+          {
+            "name": "ServiceNow",
+            "type": "IT Service Management",
+            "base_cost": 375
+          },
+          {
+            "name": "PeopleSoft",
+            "type": "HR Management",
+            "base_cost": 425
+          }
+        ],
+        "support_models": [
+          "shared",
+          "dedicated",
+          "hybrid"
+        ]
+      },
+      "timestamp": "2025-10-05T23:39:37.609842"
+    },
+    {
+      "test_name": "ERP Systems Data Structure",
+      "success": true,
+      "details": "Found 8 ERP systems and 3 support models",
+      "response_data": null,
+      "timestamp": "2025-10-05T23:39:37.610419"
+    },
+    {
+      "test_name": "SOW Generation",
+      "success": true,
+      "details": "Status: 200 (expected 200)",
+      "response_data": {
+        "sow_id": "sow_a3e2f4204602",
+        "created_at": "2025-10-05T23:39:37.663999Z",
+        "total_phases": 1,
+        "total_monthly_cost": 1680.0,
+        "total_implementation_cost": 5000.0,
+        "download_url": "/api/download-sow/sow_a3e2f4204602"
+      },
+      "timestamp": "2025-10-05T23:39:37.666077"
+    },
+    {
+      "test_name": "SOW Response Structure",
+      "success": true,
+      "details": "SOW ID: sow_a3e2f4204602, Download URL: /api/download-sow/sow_a3e2f4204602",
+      "response_data": null,
+      "timestamp": "2025-10-05T23:39:37.666728"
+    },
+    {
+      "test_name": "SOW Download",
+      "success": true,
+      "details": "PDF downloaded successfully, size: 3848 bytes",
+      "response_data": null,
+      "timestamp": "2025-10-05T23:39:37.706154"
+    },
+    {
+      "test_name": "SOW History",
+      "success": false,
+      "details": "Status: 500 (expected 200), Response: Internal Server Error",
+      "response_data": null,
+      "timestamp": "2025-10-05T23:39:37.740346"
+    }
+  ]
+}
